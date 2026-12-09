@@ -1,0 +1,1 @@
+{"mcpServers":{"blender-muse":{"args":["/absolute/path/to/blender-mcp-muse/server/mcp_server.py"],"command":"python3","env":{"BLENDER_MCP_MUSE_HOST":"127.0.0.1","BLENDER_MCP_MUSE_PORT":"9877","BLENDER_MCP_MUSE_SAFE_MODE":"1","BLENDER_MCP_MUSE_TIMEOUT":"120"}}}}
